@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AIHelp/日记/2026-11-26 上线内容.md",
+                "file": "AIHelp/日记/2026-12-03 上线内容.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-26 上线内容"
+              "title": "2026-12-03 上线内容"
             }
           }
         ]
@@ -186,8 +186,9 @@
   },
   "active": "f31ece16d08b59b1",
   "lastOpenFiles": [
-    "AIHelp/日记/2026-11-12 上线内容.md",
     "AIHelp/日记/2026-11-26 上线内容.md",
+    "AIHelp/日记/2026-12-03 上线内容.md",
+    "AIHelp/日记/2026-11-12 上线内容.md",
     "AIHelp/日记/2026-11-19 上线内容.md",
     "学习笔记/Cursor/Cursor配置不使用Sandbox.md",
     "AIHelp/日记/2026-11-05 上线内容.md",
@@ -219,7 +220,6 @@
     "学习笔记/Deepseek harness/DeepSeek Harness 运行.md",
     "学习笔记/NetCore",
     "学习笔记/Claude Code/Claude 缓存配置技巧.md",
-    "学习笔记/Python/20260709 循环依赖问题.md",
     "学习笔记/Cursor/attachments/b37593026ce2125efc9106c42b49b12a.png",
     "学习笔记/Deepseek harness",
     "学习笔记/Cursor/attachments/Pasted image 20260808114408.png",
