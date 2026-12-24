@@ -13,4 +13,21 @@ Authorized Signatory：	Arvin Erick M. Vicente
 Business Permit：（营业执照，相当于上述图片中的市长许可证）
 https://drive.google.com/file/d/1SLx5Li-YuQ7mcSQ6sHBudKFytMJiw9f8/view?usp=sharing
 
-SEC注册证书：playmate 没有
+SEC注册证书：playmate 没有提供
+GIS（General Information Sheet） （GIS，公司基本信息表）：菲律宾 证券交易委员会（SEC） 出具的收件页：
+https://drive.google.com/drive/folders/14y-FQDMUppkkfjzxGK5qgdcUIg_zTRAH
+DTI注册证书：playmate没有提供，说是不受DTI监管
+商业登记号码（SEC注册码）：2023060105850-02
+
+第二份公司信息：
+Nustar
+Company Entity：Premier Online Digital Entertainment Corporation
+Official address：16th Floor Two/Neo, 3rd Avenue Corner 28th Street, Bonifacio Global City
+City of Taguig, Metro Manila 1634
+Authorized Signatory：Zhang Yunming
+Business Permit：
+https://drive.google.com/file/d/164VwBkewF2P1dOiUVVDVn_M9o0neL-AF/view
+GIS：
+https://drive.google.com/file/d/1010FxUHmdCKhgf1kv3Q2MmWaswUXCUhB/view
+商业登记号码（SEC注册码）：2024070162002-07
+
