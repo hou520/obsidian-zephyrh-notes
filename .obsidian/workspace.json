@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AIHelp/日记/2026-12-24 上线内容.md",
+                "file": "AIHelp/日记/未命名.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,23 +21,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-24 上线内容"
-            }
-          },
-          {
-            "id": "1febd0fb510852e8",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.16.2"
-              },
-              "icon": "lucide-book-up",
-              "title": "版本说明 1.16.2"
+              "title": "未命名"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -200,26 +187,27 @@
       "workspaces:管理工作区布局": false
     }
   },
-  "active": "1febd0fb510852e8",
+  "active": "f31ece16d08b59b1",
   "lastOpenFiles": [
-    "AIHelp/日记/2026-12-18 上线内容.md",
-    "AIHelp/日记/2026-12-24 上线内容.md",
-    "AIHelp/日记/2026-12-10 上线内容.md",
-    "AIHelp/日记/2026-12-03 上线内容.md",
-    "AIHelp/日记/2026-11-26 上线内容.md",
-    "AIHelp/日记/2026-11-12 上线内容.md",
-    "AIHelp/日记/2026-11-19 上线内容.md",
-    "学习笔记/Cursor/Cursor配置不使用Sandbox.md",
-    "AIHelp/日记/2026-11-05 上线内容.md",
     "AIHelp/日记/2026-10-31 twilio购买菲律宾手机号.md",
+    "AIHelp/日记/未命名.md",
+    "AIHelp/日记/2026-12-24 上线内容.md",
+    "AIHelp/日记/2026/2026-12-18 上线内容.md",
+    "AIHelp/日记/2026/2026-12-10 上线内容.md",
+    "AIHelp/日记/2026/2026-12-03 上线内容.md",
+    "AIHelp/日记/2026/2026-11-26 上线内容.md",
+    "AIHelp/日记/2026/2026-11-12 上线内容.md",
+    "AIHelp/日记/2026/2026-11-19 上线内容.md",
+    "学习笔记/Cursor/Cursor配置不使用Sandbox.md",
+    "AIHelp/日记/2026/2026-11-05 上线内容.md",
     "AIHelp/日记/attachments/Pasted image 20261031112358.png",
     "AIHelp/日记/attachments/Pasted image 20261031112347.png",
     "AIHelp/日记/attachments/Pasted image 20261031112337.png",
     "AIHelp/日记/attachments/Pasted image 20261031112325.png",
-    "AIHelp/日记/2026-10-23 上线内容.md",
-    "AIHelp/日记/2026-10-22 上线内容.md",
+    "AIHelp/日记/2026/2026-10-23 上线内容.md",
+    "AIHelp/日记/2026/2026-10-22 上线内容.md",
     "学习笔记/Cursor/aihelp-dev.md",
-    "AIHelp/日记/2026-10-15 上线.md",
+    "AIHelp/日记/2026/2026-10-15 上线.md",
     "学习笔记/NetCore/项目编译报错 CreateAppHost 失败.md",
     "conflict-files-obsidian-git.md",
     "思维导图/Excalidraw/Drawing 2026-02-20 19.08.02.excalidraw.md",
@@ -227,14 +215,13 @@
     "思维导图/思维导图.canvas",
     "思维导图/Excalidraw",
     "思维导图",
-    "AIHelp/日记/2026-08-20 上线.md",
+    "AIHelp/日记/2026/2026-08-20 上线.md",
     "学习笔记/Git/Obsidian+Github.md",
-    "AIHelp/日记/2026-09-23 上线.md",
+    "AIHelp/日记/2026/2026-09-23 上线.md",
     "学习笔记/Cursor/Cursor UI配置.md",
     "学习笔记/Cursor/codegraph.md",
     "学习笔记/windows/JetBrains 全家桶共用 Qoder CN 插件.md",
-    "AIHelp/日记/2026-09-17 上线.md",
-    "学习笔记/Deepseek harness/dsh-web-all安装.md",
+    "AIHelp/日记/2026/2026-09-17 上线.md",
     "学习笔记/NetCore",
     "学习笔记/Cursor/attachments/b37593026ce2125efc9106c42b49b12a.png",
     "学习笔记/Deepseek harness",
