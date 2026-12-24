@@ -13,15 +13,31 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AIHelp/日记/2026-12-18 上线内容.md",
+                "file": "AIHelp/日记/2026-12-24 上线内容.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-18 上线内容"
+              "title": "2026-12-24 上线内容"
+            }
+          },
+          {
+            "id": "1febd0fb510852e8",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.16.2"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -184,10 +200,11 @@
       "workspaces:管理工作区布局": false
     }
   },
-  "active": "f31ece16d08b59b1",
+  "active": "1febd0fb510852e8",
   "lastOpenFiles": [
-    "AIHelp/日记/2026-12-10 上线内容.md",
     "AIHelp/日记/2026-12-18 上线内容.md",
+    "AIHelp/日记/2026-12-24 上线内容.md",
+    "AIHelp/日记/2026-12-10 上线内容.md",
     "AIHelp/日记/2026-12-03 上线内容.md",
     "AIHelp/日记/2026-11-26 上线内容.md",
     "AIHelp/日记/2026-11-12 上线内容.md",
@@ -218,7 +235,6 @@
     "学习笔记/windows/JetBrains 全家桶共用 Qoder CN 插件.md",
     "AIHelp/日记/2026-09-17 上线.md",
     "学习笔记/Deepseek harness/dsh-web-all安装.md",
-    "学习笔记/Deepseek harness/DeepSeek Harness 实际安装使用.md",
     "学习笔记/NetCore",
     "学习笔记/Cursor/attachments/b37593026ce2125efc9106c42b49b12a.png",
     "学习笔记/Deepseek harness",
