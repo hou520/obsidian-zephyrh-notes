@@ -31,3 +31,17 @@ GIS：
 https://drive.google.com/file/d/1010FxUHmdCKhgf1kv3Q2MmWaswUXCUhB/view
 商业登记号码（SEC注册码）：2024070162002-07
 
+操作流程：
+1、twilio后台发起监管合规
+![[Pasted image 20261224150134.png]]
+![[Pasted image 20261224150217.png]]
+
+2、填写相关表单并提交相关证明文件：
+![[Pasted image 20261224150305.png]]
+![[Pasted image 20261224150325.png]]
+
+3、收到通知邮件
+失败：
+![[Pasted image 20261224150457.png]]
+成功：
+![[Pasted image 20261224150443.png]]
