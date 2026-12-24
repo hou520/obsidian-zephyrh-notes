@@ -43,5 +43,20 @@ https://drive.google.com/file/d/1010FxUHmdCKhgf1kv3Q2MmWaswUXCUhB/view
 3、收到通知邮件
 失败：
 ![[Pasted image 20261224150457.png]]
+![[Pasted image 20261224150516.png]]
+
 成功：
-![[Pasted image 20261224150443.png]]
+![[Pasted image 20261224150539.png]]
+![[Pasted image 20261224150548.png]]
+
+4、twilio后台购买已通过审核地址的号码
+![[Pasted image 20261224150634.png]]
+
+选择指定区号段
+![[v2-bb8159d95f4c397616bca82ee69138f7.png]]
+
+完成相应表单填充![[v2-59aad5b15740776ade05a6b93302fc61.png]]
+
+购买成功后配置回调地址
+![[Pasted image 20261224150833.png]]
+
